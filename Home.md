@@ -69,7 +69,7 @@ c
 t  
 
 explanation:  
-# - comment line  
+\# - comment line  
 T, t - push and pop default time in milliseconds between scene file changes  
 C, c - push and pop flag to show console 1 or hide console 0. Depends on program, most need console, so start with 1  
 P, p - push and pop path (or part path to be concatonated) to test_list.txt folder  
