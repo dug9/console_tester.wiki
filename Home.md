@@ -30,8 +30,7 @@ Screenshot:
 
 File formats explained with examples
 version_list.txt - where you put the program versions you want to test
-example:
-`
+example:> 
 P ../../../freewrl/freex3d/projectfiles_2022/x64/Debug_glew/
 G "-g %dx%d+%d+%d"
 O --pin TT -J sm
@@ -40,7 +39,8 @@ E freeWRL.exe
 o
 g
 p
-`
+<
+
 explanation:
 `
 P, p - push and pop path
