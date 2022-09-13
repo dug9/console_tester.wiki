@@ -30,7 +30,7 @@ Screenshot:
 
 File formats explained with examples
 version_list.txt - where you put the program versions you want to test
-example >>>
+example:
 P ../../../freewrl/freex3d/projectfiles_2022/x64/Debug_glew/
 G "-g %dx%d+%d+%d"
 O --pin TT -J sm
@@ -39,7 +39,7 @@ E freeWRL.exe
 o
 g
 p
-<<<
+
 explanation:
 P, p - push and pop path
 G, g - push and pop commandline geometry format string, will be used in sprintf as format string
@@ -47,7 +47,7 @@ O, o - push and pop additional commandline options for the program version
 E - executable program version (will get a separate index for each one in a list in console_tester)
 
 test_suite.txt - where you put a list of test_list.txt
-example >>>
+example:
 # #=comment, P=push path prefix p=pop path prefix F=scene file E=executable S=path to another suite_list.txt
 T 4000
 C 0
@@ -67,22 +67,23 @@ p
 p
 c
 t
-<<<
+
 explanation:
 # - comment line
 T, t - push and pop default time in milliseconds between scene file changes
 C, c - push and pop flag to show console 1 or hide console 0. Depends on program, most need console, so start with 1
 P, p - push and pop path (or part path to be concatonated) to test_list.txt folder
 S test_list.txt name (can be different names)
+
 test_list.txt - where you list the scene files to test, usually in same folder as test scenes
-example >>>
+example:
 P EntityDiscovery
 R run2.bat
 F A.x3d
 F B.x3d
 p
 F x.x3d
-<<<
+
 explanation:
 P, p push and pop relative path (will be concatonated)
 F - a scene file - the normal way to do it
