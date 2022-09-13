@@ -48,7 +48,7 @@ E - executable program version (will get a separate index for each one in a list
 
 test_suite.txt - where you put a list of test_list.txt  
 example:  
-# #=comment, P=push path prefix p=pop path prefix F=scene file E=executable S=path to another suite_list.txt  
+\# \#=comment, P=push path prefix p=pop path prefix F=scene file E=executable S=path to another suite_list.txt  
 T 4000  
 C 0  
 P C:/Users/dougs/Documents/dev/source2/tests  
