@@ -28,8 +28,8 @@ when program ends, it shows scoring on screen and in test_report.txt. Programmer
 Screenshot:
 ![console_tester_screenshot_fw_fw](https://user-images.githubusercontent.com/2261647/189942922-639b55d5-6725-48d8-8186-a21898a66297.png)
 
-File formats explained with examples
-version_list.txt - where you put the program versions you want to test
+File formats explained with examples  
+version_list.txt - where you put the program versions you want to test  
 example:  
 P ../../../freewrl/freex3d/projectfiles_2022/x64/Debug_glew/  
 G "-g %dx%d+%d+%d"  
