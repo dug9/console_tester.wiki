@@ -27,3 +27,63 @@ when program ends, it shows scoring on screen and in test_report.txt. Programmer
 
 Screenshot:
 ![console_tester_screenshot_fw_fw.png](https://drive.google.com/file/d/1m272prs7mg5tvMQokYXFPyZc3EYuau0c/view?usp=sharing)
+
+File formats explained with examples
+version_list.txt - where you put the program versions you want to test
+example >>>
+P ../../../freewrl/freex3d/projectfiles_2022/x64/Debug_glew/
+G "-g %dx%d+%d+%d"
+O --pin TT -J sm
+E freeWRL_beforeGeomRep.exe
+E freeWRL.exe
+o
+g
+p
+<<<
+explanation:
+P, p - push and pop path
+G, g - push and pop commandline geometry format string, will be used in sprintf as format string
+O, o - push and pop additional commandline options for the program version
+E - executable program version (will get a separate index for each one in a list in console_tester)
+
+test_suite.txt - where you put a list of test_list.txt
+example >>>
+# #=comment, P=push path prefix p=pop path prefix F=scene file E=executable S=path to another suite_list.txt
+T 4000
+C 0
+P C:/Users/dougs/Documents/dev/source2/tests
+S test_list_all.txt
+S test_list_51.txt
+S CubeMapTexture/test_list.txt
+p
+P C:/Users/dougs/Documents/dev/source2/freewrlwebpages/htdocs/tests
+S test_list.txt
+p
+P https://freewrl.sourceforge.io/tests
+S test_list.txt
+P numbered
+S test_list.txt
+p
+p
+c
+t
+<<<
+explanation:
+# - comment line
+T, t - push and pop default time in milliseconds between scene file changes
+C, c - push and pop flag to show console 1 or hide console 0. Depends on program, most need console, so start with 1
+P, p - push and pop path (or part path to be concatonated) to test_list.txt folder
+S test_list.txt name (can be different names)
+test_list.txt - where you list the scene files to test, usually in same folder as test scenes
+example >>>
+P EntityDiscovery
+R run2.bat
+F A.x3d
+F B.x3d
+p
+F x.x3d
+<<<
+explanation:
+P, p push and pop relative path (will be concatonated)
+F - a scene file - the normal way to do it
+R - a .bat that takes 2 full paths to executables (one for left, one for right), rarely used, for more complex scenarios such as running 2 scenes for left, and 2 for right, for scenes that communicate with each other
