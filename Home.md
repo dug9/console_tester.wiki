@@ -6,10 +6,10 @@ program requirements:
 3. currently windows 10/11
 
 Setup:
-put paths to 2 or more exe versions in version_list.txt
-put paths to one or more test_list.txt in test_suite.txt
-- version_list.txt and test_suite.txt are in folder with console_tester.exe
-list scene files in test_list.txt in folder where scene files are
+* put paths to 2 or more exe versions in version_list.txt
+* put paths to one or more test_list.txt in test_suite.txt
+* - version_list.txt and test_suite.txt are in folder with console_tester.exe
+* list scene files in test_list.txt in folder where scene files are
 
 running console_tester:
 after starting, adjust size position of console window so minimum height at bottom of screen
