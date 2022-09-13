@@ -26,7 +26,7 @@ keyboard control - a few lower case keys, see code for latest: ESC to exit early
 when program ends, it shows scoring on screen and in test_report.txt. Programmer then manually runs and investigates difference / problem / bug.
 
 Screenshot:
-![console_tester_screenshot_fw_fw.png](https://drive.google.com/file/d/1m272prs7mg5tvMQokYXFPyZc3EYuau0c/view?usp=sharing)
+![console_tester_screenshot_fw_fw](https://user-images.githubusercontent.com/2261647/189942922-639b55d5-6725-48d8-8186-a21898a66297.png)
 
 File formats explained with examples
 version_list.txt - where you put the program versions you want to test
