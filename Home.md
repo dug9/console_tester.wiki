@@ -12,10 +12,10 @@ Setup:
 * list scene files in test_list.txt in folder where scene files are
 
 running console_tester:
-after starting, adjust size position of console window so minimum height at bottom of screen
-answer question prompts:
-enter integer index to exe for left and right
-enter integer index of test suite to run
+1. after starting, adjust size position of console window so minimum height at bottom of screen
+2. answer question prompts:
+* enter integer index to exe for left and right
+* enter integer index of test suite to run
 Will pass test file path to both left and right exe, wait a few seconds for keyboard scoring or control key by human operator, then kill both programs and repeat with next test scene file.
 
 keyboard scoring - any CAPS key, suggestions: D for difference, A for one side aborts B for blackscreen
@@ -30,16 +30,16 @@ Screenshot:
 
 File formats explained with examples
 version_list.txt - where you put the program versions you want to test
-example:> 
-P ../../../freewrl/freex3d/projectfiles_2022/x64/Debug_glew/
-G "-g %dx%d+%d+%d"
-O --pin TT -J sm
-E freeWRL_beforeGeomRep.exe
-E freeWRL.exe
-o
-g
-p
-<
+example:
+`P ../../../freewrl/freex3d/projectfiles_2022/x64/Debug_glew/`
+`G "-g %dx%d+%d+%d"`
+`O --pin TT -J sm`
+`E freeWRL_beforeGeomRep.exe`
+`E freeWRL.exe`
+`o`
+`g`
+`p`
+
 
 explanation:
 `
